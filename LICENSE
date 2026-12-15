@@ -2,11 +2,10 @@ MIT License
 
 Copyright (c) 2026 swordow
 
-Scope: This MIT License applies solely to README.md, apply_patch.py,
-and original documentation authored in this repository (and to the
-.patch file solely with respect to original maintainer-authored
-modifications). It does not grant or alter rights in any third-party
-software or vendor firmware.
+Scope: This MIT License applies solely to README.md and original
+documentation authored in this repository. It does not apply to,
+relicense, or alter rights in the compiled firmware binary, any
+third-party open-source component, or any vendor-originated code.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
